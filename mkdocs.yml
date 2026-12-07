@@ -84,11 +84,13 @@ nav:
     - CapFrameX: capframex.md
     - Clementine: clementine.md
     - Clink: clink.md
+    - CopyQ: copyq.md
     - CPU-Z: cpu-z.md
     - CrystalDiskInfo: crystaldiskinfo.md
     - Darktable: darktable.md
     - DB Browser for SQLite: db-browser-for-sqlite.md
     - DBeaver Community Edition: dbeaver.md
+    - Deluge: deluge.md
     - Docker Desktop: docker-desktop.md
     - draw.io: drawio.md
     - Duplicati: duplicati.md
@@ -128,6 +130,7 @@ nav:
     - LMMS: lmms.md
     - MediaInfo: mediainfo.md
     - Microsoft PowerToys: powertoys.md
+    - Mixxx: mixxx.md
     - MobaXterm: mobaxterm.md
     - Mozilla Firefox: firefox.md
     - Mozilla Thunderbird: thunderbird.md
@@ -135,6 +138,7 @@ nav:
     - MPC-HC: mpc-hc.md
     - mpv: mpv.md
     - mRemoteNG: mremoteng.md
+    - MuseScore: musescore.md
     - MusicBee: musicbee.md
     - MusicBrainz Picard: musicbrainz-picard.md
     - Nextcloud Desktop: nextcloud.md
@@ -160,6 +164,7 @@ nav:
     - RustDesk: rustdesk.md
     - ScreenToGif: screentogif.md
     - ShareX: sharex.md
+    - Shotcut: shotcut.md
     - Signal Desktop: signal.md
     - Sublime Text: sublime-text.md
     - Sumatra PDF: sumatrapdf.md
